@@ -3,7 +3,7 @@
 Mark: a 12-slot stator lamination with a six-step phase voltage (steps) and its sinusoidal current (gold) in the bore.
 
 ## Folders
-- `horizontal/` – icon + wordmark + tagline (also `-no-tagline`)
+- `horizontal/` – icon + wordmark (files keep the `-no-tagline` name)
 - `stacked/` – icon above wordmark
 - `icon/` – mark only, plus app icons on navy / white tiles
 - `favicon/` – simplified mark for small sizes (16–48 px)
@@ -27,7 +27,7 @@ Files outside `editable-text/` have text converted to outlines, so they look rig
 - White `#FFFFFF`
 
 ## Type
-Archivo (Google Fonts, free): wordmark ExtraBold 800 (matches the website header), tagline Medium 500, letter-spaced.
+Archivo (Google Fonts, free): wordmark ExtraBold 800 (matches the website header). No tagline.
 
 ## Minimum sizes
 - Full mark: 48 px / 12 mm wide icon. Below that, use the favicon mark.
