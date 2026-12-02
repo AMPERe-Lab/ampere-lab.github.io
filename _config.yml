@@ -2,19 +2,19 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: AMPERE Lab
+title: AMPERE
 first_name: Nishanth
 middle_name:
 last_name: Gadiyar
 email: ngadiyar@nd.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  AMPERE Laboratory — Advanced Electric Machines and Power Electronics Research Laboratory at the University of Notre Dame.
+  Advanced Electric Machines and Power Electronics Research Laboratory (AMPERE) at the University of Notre Dame.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: electric machines, power electronics, electromechanical systems, Notre Dame
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: logo/favicon/favicon.svg # AMPERE Lab mark (turns white in dark mode); PNG fallbacks are in assets/img/logo/png
+icon: logo/favicon/favicon.svg # AMPERE mark (turns white in dark mode); PNG fallbacks are in assets/img/logo/png
 
 url: https://ampere-lab.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root

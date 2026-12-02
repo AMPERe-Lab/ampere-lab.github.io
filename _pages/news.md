@@ -2,7 +2,7 @@
 layout: ampere-page
 title: News
 permalink: /news/
-description: Announcements, awards, and updates from the AMPERE Lab.
+description: Announcements, awards, and updates from AMPERE.
 nav: false
 nav_order: 5
 ---

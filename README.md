@@ -1,6 +1,6 @@
-# AMPERE Lab website
+# AMPERE website
 
-Source for <https://ampere-lab.github.io>, the website of the AMPERE Lab (Department of Electrical Engineering, University of Notre Dame). It is a Jekyll site built on the [al-folio](https://github.com/alshedivat/al-folio) theme.
+Source for <https://ampere-lab.github.io>, the website of AMPERE, the Advanced Electric Machines and Power Electronics Research Laboratory (Department of Electrical Engineering, University of Notre Dame). It is a Jekyll site built on the [al-folio](https://github.com/alshedivat/al-folio) theme.
 
 Every push to `main` builds and deploys the site through the **Deploy site** GitHub Action. Changes go live a few minutes later.
 
