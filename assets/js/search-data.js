@@ -42,8 +42,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
-            },},{id: "news-ampere-lab-is-now-live",
-          title: 'AMPERE Lab is now live!',
+            },},{id: "news-ampere-is-now-live",
+          title: 'AMPERE is now live!',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2/";

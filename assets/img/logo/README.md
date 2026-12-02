@@ -1,4 +1,4 @@
-# AMPERE Lab logo
+# AMPERE logo
 
 Mark: a 12-slot stator lamination with a six-step phase voltage (steps) and its sinusoidal current (gold) in the bore.
 
